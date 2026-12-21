@@ -1,7 +1,7 @@
 # vAFS
-Last updated: 2026-11-18
+Last updated: 2026-12-21
 
-This repository includes a file-based local AFS reader and its separate read-only MCP entrypoint, alongside the historical Virtual Agentic FileSystem prototype. The hosted virtual filesystem layer is cancelled; current maintenance aligns the existing AFS catalog and exported scaffold with the [AFS standard](https://github.com/alvarovillalbaa/afs).
+**Active · top priority.** vAFS is the Virtual Agentic FileSystem for [AFS](https://github.com/alvarovillalbaa/afs) workspaces. The project includes the local file reader, its read-only MCP entrypoint and a hosted layer under development. The hosted contracts are prototypes. The next milestone is an isolated, read-only retrieval path for one authorized workspace, with source revisions and access checks verified before adding writeback.
 
 Start with [AGENTS.md](AGENTS.md), [REFERENCES.md](REFERENCES.md), [SOURCES.md](SOURCES.md), and [GAPS.md](GAPS.md). Hosted runtime surfaces remain prototype contracts; the local reader/MCP evidence and its limits are documented below.
 
@@ -18,7 +18,7 @@ Start with [AGENTS.md](AGENTS.md), [REFERENCES.md](REFERENCES.md), [SOURCES.md](
 - CLI and MCP bridge in `bin/vafs.mjs` and `bin/vafs-mcp.mjs`.
 - Exportable skills in `packages/skills/vafs-use` and `packages/skills/vafs-devs`.
 
-The historical prototype uses Supabase for metadata. The current AFS contract keeps maintained instructions, unique knowledge, and work history in `agents-fs`, raw artifacts in private Drive, goals in Notion, references in REFERENCES.md, and provenance in SOURCES.md. The prototype's legacy raw routes remain documented in [GAPS.md](GAPS.md).
+The hosted prototype uses Supabase for metadata. The current AFS contract keeps maintained instructions, unique knowledge, and work history in `agents-fs`, raw artifacts in private Drive, goals in Notion, references in REFERENCES.md, and provenance in SOURCES.md. The prototype's legacy raw routes remain documented in [GAPS.md](GAPS.md).
 
 ## Commands
 

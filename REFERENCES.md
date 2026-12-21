@@ -7,4 +7,4 @@
 - [Historical architecture](docs/architecture.md), [API](docs/api.md), [deployment](docs/deployment.md) and [testing](docs/testing.md): existing prototype owner documents.
 - [Next Server and Client Components](https://nextjs.org/docs/app/getting-started/server-and-client-components): official guide inspected for the small static presentation changes; local package guides are absent in this clean clone.
 
-Source identity and limits are recorded in [SOURCES.md](SOURCES.md); unresolved boundaries in [GAPS.md](GAPS.md). These references do not authorize development of the cancelled virtual filesystem layer.
+Source identity and limits are recorded in [SOURCES.md](SOURCES.md); unresolved boundaries in [GAPS.md](GAPS.md). See [current project direction](AGENTS.md) for scope and [source history](SOURCES.md) for the December decision.
