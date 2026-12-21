@@ -1,8 +1,8 @@
 # Gaps
 
-## Cancelled runtime boundary
+## Hosted runtime gaps
 
-The virtual filesystem layer remains cancelled. Existing `uploadRaw` in `lib/vafs/services.ts`, `/api/v1/raw`, raw demo records in `lib/vafs/fixtures.ts`, `lib/vafs/cleanup-agent.ts`, CLI/MCP operations and `vafs.write.raw` scopes are historical prototype contracts. They still describe repository raw proposals, not private Drive preservation. Their removal or redesign requires an accepted runtime/API/security scope; this maintenance adds no Drive integration, cleanup execution, access-control change, activation or deployment.
+Hosted development is active. The first milestone is read-only retrieval with verified identity, workspace membership, denial across workspaces and revision-bound citations. Existing `uploadRaw` in `lib/vafs/services.ts`, `/api/v1/raw`, raw demo records in `lib/vafs/fixtures.ts`, `lib/vafs/cleanup-agent.ts`, CLI/MCP operations and `vafs.write.raw` scopes are historical prototype contracts. They still describe repository raw proposals, not private Drive preservation. Their removal or redesign requires an accepted runtime/API/security scope; this maintenance adds no Drive integration, cleanup execution, access-control change, activation or deployment.
 
 ## Historical evidence and authority
 

@@ -1,11 +1,11 @@
 ---
 name: vafs-use
-description: Reference the historical VAFS prototype and its maintained AFS export template under explicit task authority; the virtual filesystem layer is cancelled.
+description: Use the vAFS local reader, read-only MCP profile and AFS export template. Distinguish hosted prototypes from available integrations.
 ---
 
 # VAFS Use
 
-The virtual filesystem layer is cancelled. This package retains historical operation references and an existing AFS scaffold. Do not announce, roadmap, activate, or develop that layer. Use the canonical AFS standard for workspace semantics; legacy raw API/MCP behavior is not a private Drive integration.
+vAFS is active. Prefer the verified local reader and read-only MCP profile. Check availability and authorization before any hosted operation. Use the canonical AFS standard for workspace semantics; legacy raw API/MCP behavior is not a private Drive integration.
 
 ## Core Rules
 
