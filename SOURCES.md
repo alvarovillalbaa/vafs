@@ -23,3 +23,9 @@ pins 16.2.6. The corrections change existing data/Markdown only and use no Next
 APIs. Validation uses the [published AFS source](https://github.com/alvarovillalbaa/afs/tree/4935baf22571bae68caf4318843e4c1164a8c22d)
 and records exact validator hashes and limits in the
 [owner review](docs/audits/2026/11-18/migration-review/README.md).
+
+## Owner direction · 26 December 2026
+
+The owner requested a [completion plan](docs/plans/2026/12-26/README.md) for remote MCP, REST and agent skills without a dashboard. GitHub owns the selected `agents-fs` content. QMD provides search. The application database handles identity and connections. The plan separates these decisions from proposed implementation defaults and the optional write path.
+
+Reviewed the [current source](https://github.com/alvarovillalbaa/vafs/tree/caf54d8132e482f837eb055ef02a4416c776fa30) and [priority update](https://github.com/alvarovillalbaa/vafs/pull/3). The [storage plan](docs/plans/2026/12-26/source-and-access.md) links the pinned QMD implementation and GitHub permission model. The [interface plan](docs/plans/2026/12-26/interfaces.md) links the selected MCP specification and OAuth guidance. These references inform proposed work. They provide no runtime acceptance evidence.

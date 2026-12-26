@@ -1,4 +1,7 @@
 # API Reference
+
+> Historical prototype inventory. For the proposed release, use the [REST, remote MCP and skills contract](plans/2026/12-26/interfaces.md).
+
 Last updated: 2026-05-17
 
 ## Auth

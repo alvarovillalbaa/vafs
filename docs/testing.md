@@ -1,4 +1,7 @@
 # Testing
+
+> These results cover the recorded local scopes. See the separate [hosted acceptance gates](plans/2026/12-26/release.md).
+
 Last updated: 2026-11-07
 
 ## Current Gates
