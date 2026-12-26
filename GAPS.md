@@ -13,3 +13,7 @@ The template owner must choose and verify the correct private Drive destination 
 ## Verification limits
 
 The clone has no installed application dependencies or package-local Next guides. Official guide inspection covered static labels only. Focused checks can execute dependency-free catalog/export consumers under local Node and compare the exported Markdown bytes; full Next build, broad TypeScript/lint, browser, OAuth, database and hosted-CI proof remain outside this task's checks.
+
+## Delivery gates · 26 December 2026
+
+Track remaining work in the [headless service plan](docs/plans/2026/12-26/README.md). Verify the issuer with an external client, QMD isolation and deletion with real indexed fixtures, and access revocation with two independent workspaces. Record actual deployment targets, retention settings and measured limits before rollout. The [release checklist](docs/plans/2026/12-26/release.md) defines the evidence needed to close these gaps.

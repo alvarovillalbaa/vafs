@@ -5,6 +5,12 @@ This repository includes a file-based local AFS reader and its separate read-onl
 
 Start with [AGENTS.md](AGENTS.md), [REFERENCES.md](REFERENCES.md), [SOURCES.md](SOURCES.md), and [GAPS.md](GAPS.md). Hosted runtime surfaces remain prototype contracts; the local reader/MCP evidence and its limits are documented below.
 
+## Hosted delivery plan
+
+[Build the headless service](docs/plans/2026/12-26/README.md) · [REST, remote MCP and agent skills](docs/plans/2026/12-26/interfaces.md) · [GitHub, QMD and Postgres](docs/plans/2026/12-26/source-and-access.md)
+
+The December plan supersedes the earlier hosted design. [PR #3](https://github.com/alvarovillalbaa/vafs/pull/3) tracks the project status update. The routes and dashboard below describe the current prototype. The plan does not enable hosted access.
+
 ## What This Repo Implements
 
 - Next.js 16 app and route handlers for the VAFS console and public API.
