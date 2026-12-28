@@ -1,11 +1,11 @@
 ---
 name: vafs-devs
-description: Historical VAFS integration contract retained as reference; do not develop the cancelled virtual filesystem layer.
+description: Develop the vAFS virtual filesystem and distinguish the local reader from proposed hosted integrations.
 ---
 
 # VAFS Developers
 
-This is historical prototype guidance. The virtual filesystem layer is cancelled; the contracts below do not authorize new integrations, feature work, deployment, or changed access controls. Current AFS maintenance uses the canonical standard and the existing export template.
+vAFS is active. Use the contracts below as design targets for hosted development. Validate identity, workspace isolation and source provenance before enabling reads. Keep deployments, permission changes and external writeback separately scoped. Use the canonical AFS standard and existing export template.
 
 ## Integration Contract
 

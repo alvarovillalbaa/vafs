@@ -4,9 +4,9 @@
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
 <!-- END:nextjs-agent-rules -->
 
-## AFS maintenance scope
+## Product direction · 2026-12-21
 
-The virtual filesystem layer is cancelled. Maintain the existing AFS catalogs and exported templates under explicit task authority; do not announce, roadmap, or develop that layer. Historical runtime mock contracts remain evidence, not authority to activate integrations.
+The virtual filesystem is an active, top-priority project. Maintain the AFS catalog, exported templates and local reader while developing the hosted layer. Keep local-only behavior independently usable. For hosted work, first verify tenant-scoped reads, denied access and provenance with synthetic fixtures. A roadmap decision does not activate integrations, grant credentials, or authorize deployment.
 
 AFS management lives in AGENTS.md. Root REFERENCES.md catalogs guides, SOURCES.md records provenance, and GAPS.md names unresolved owners. Application evidence lives in docs/ under YYYY/MM-DD/. Raw artifacts belong in the correct private Drive, goals in canonical Notion, and templates beside their generated content. Knowledge is unique generalized synthesis; research uses defined units. Use branch-and-PR review when authorized, with no inferred merge authority.
 

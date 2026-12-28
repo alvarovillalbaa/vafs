@@ -68,14 +68,14 @@ export default function DocsPage() {
 
         <article className="space-y-10">
           <section id="overview" className="scroll-mt-20">
-            <Badge variant="outline">Historical prototype · AFS {afsStandard.lastUpdated}</Badge>
+            <Badge variant="outline">In development · AFS {afsStandard.lastUpdated}</Badge>
             <h1 className="mt-4 max-w-3xl font-heading text-4xl font-semibold tracking-normal">
-              Historical vAFS prototype for AFS-compatible agents-fs repositories.
+              vAFS for AFS-compatible agents-fs repositories.
             </h1>
             <p className="mt-4 max-w-3xl text-base leading-7 text-zinc-600">
-              The virtual filesystem layer is cancelled. This repository retains
-              its prototype contracts and maintains the existing AFS catalog and
-              export template. Raw AFS artifacts belong in private Drive.
+              The local reader and read-only MCP entrypoint are available.
+              Hosted retrieval is in development. The contracts below describe
+              the prototype. Raw AFS artifacts belong in private Drive.
             </p>
             <div className="mt-6 grid gap-3 md:grid-cols-4">
               <DocFact icon={FolderGit2} label="Source" value="agents-fs" />

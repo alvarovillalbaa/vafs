@@ -2,7 +2,11 @@
 
 ## Contract source
 
-The current AFS standard was inspected from the `alvarovillalbaa/afs` checkout at `c017346`, including its standard, cancellation guidance and validation contract. [Canonical source](https://github.com/alvarovillalbaa/afs/blob/c017346/skills/use-afs/references/afs-standard.md). The installed skill's older taxonomy yields to the user's 2026-10-10 request; its cancellation restriction remains in force.
+The current AFS standard was inspected from the `alvarovillalbaa/afs` checkout at `c017346`, including its standard, cancellation guidance and validation contract. [Canonical source](https://github.com/alvarovillalbaa/afs/blob/c017346/skills/use-afs/references/afs-standard.md). The installed skill's older taxonomy yields to the user's 2026-10-10 request; its previous product status is retained here as history.
+
+## Owner decision · 2026-12-21
+
+The owner restored the virtual filesystem to active development as a top-priority project. This supersedes the product status in the November maintenance review. The previous technical evidence and limits remain intact. See [current scope](AGENTS.md) and [hosted gaps](GAPS.md).
 
 ## Existing prototype and template
 

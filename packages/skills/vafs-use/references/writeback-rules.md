@@ -11,4 +11,4 @@ Last updated: 2026-10-10
 - Do not commit directly to the default branch.
 - Use branch and pull request for cleanup-agent changes.
 
-These are AFS placement rules. The cancelled prototype's existing raw route and cleanup mocks do not implement Drive preservation or source ingestion.
+These are AFS placement rules. The hosted prototype's existing raw route and cleanup mocks do not implement Drive preservation or source ingestion.
