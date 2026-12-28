@@ -1,4 +1,7 @@
 # vAFS Architecture
+
+> Historical prototype inventory. For the proposed release, use the [GitHub and QMD architecture](plans/2026/12-26/source-and-access.md).
+
 Last updated: 2026-11-13
 
 ## Ownership

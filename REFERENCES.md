@@ -1,5 +1,7 @@
 # References
 
+- [Headless vAFS delivery plan](docs/plans/2026/12-26/README.md) and [release gates](docs/plans/2026/12-26/release.md) for the GitHub-backed service.
+
 - [AFS standard](https://github.com/alvarovillalbaa/afs/blob/c017346/skills/use-afs/references/afs-standard.md): current taxonomy and external source owners.
 - [Maintenance and validation](https://github.com/alvarovillalbaa/afs/blob/c017346/skills/use-afs/references/maintenance-and-validation.md): preservation and structural checks.
 - [Existing catalog and runtime export](lib/vafs/afs-contract.ts): maintained AFS data consumed by the prototype.

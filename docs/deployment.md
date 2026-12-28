@@ -1,4 +1,7 @@
 # Deployment
+
+> Historical prototype inventory. For the proposed release, use the [headless deployment and rollback plan](plans/2026/12-26/release.md).
+
 Last updated: 2026-05-17
 
 ## Services
