@@ -1,4 +1,9 @@
 # vAFS
+
+<!-- project-family:start -->
+> **Project family:** [Agent Infrastructure](https://github.com/alvarovillalbaa#agent-infrastructure) · **Area:** Local context reader
+<!-- project-family:end -->
+
 Last updated: 2026-12-21
 
 **Active · top priority.** vAFS is the Virtual Agentic FileSystem for [AFS](https://github.com/alvarovillalbaa/afs) workspaces. The project includes the local file reader, its read-only MCP entrypoint and a hosted layer under development. The hosted contracts are prototypes. The next milestone is an isolated, read-only retrieval path for one authorized workspace, with source revisions and access checks verified before adding writeback.
