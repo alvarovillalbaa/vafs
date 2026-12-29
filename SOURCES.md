@@ -2,7 +2,9 @@
 
 ## Contract source
 
-The current AFS standard was inspected from the `alvarovillalbaa/afs` checkout at `c017346`, including its standard, cancellation guidance and validation contract. [Canonical source](https://github.com/alvarovillalbaa/afs/blob/c017346/skills/use-afs/references/afs-standard.md). The installed skill's older taxonomy yields to the user's 2026-10-10 request; its previous product status is retained here as history.
+The [29 December standard](https://github.com/alvarovillalbaa/afs/blob/3a7fbf4b21a507a0e05dac763d47f46ed84a7a47/skills/use-afs/references/afs-standard.md) governs the [path catalog and export](lib/vafs/afs-contract.ts). The intake rules do not change reader permissions.
+
+The earlier AFS standard was inspected from the `alvarovillalbaa/afs` checkout at `c017346`, including its standard, cancellation guidance and validation contract. [Canonical source](https://github.com/alvarovillalbaa/afs/blob/c017346/skills/use-afs/references/afs-standard.md). The installed skill's older taxonomy yields to the user's 2026-10-10 request; its previous product status is retained here as history.
 
 ## Owner decision · 2026-12-21
 

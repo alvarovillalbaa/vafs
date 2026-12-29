@@ -26,7 +26,7 @@ vAFS is active. Prefer the verified local reader and read-only MCP profile. Chec
 
 ## Writeback
 
-- Preserve unprocessed inputs in the correct private Drive; verify a recoverable copy before deleting original bytes.
+- Use raw/ only for permitted transient intake. Retain the original Slack #raw or Drive link, respect access boundaries and verify a recoverable copy before deleting original bytes. This placement rule does not enable reader access.
 - Put unique generalized synthesis in `knowledge/`; operational procedures belong in `cookbooks/` or `runbooks/`.
 - Catalog references in REFERENCES.md and provenance/capture status in SOURCES.md. Record unresolved understanding in GAPS.md.
 - Define continuous research in `research/<unit>/README.md` with ordered questions, hypotheses, reasoning, method, evidence and status.

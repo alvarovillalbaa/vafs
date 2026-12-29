@@ -1,7 +1,7 @@
 # Writeback Rules
-Last updated: 2026-10-10
+Last updated: 2026-12-29
 
-- Preserve raw, unprocessed material in the correct private Drive and register source identity, capture status and verified artifact links in SOURCES.md.
+- Use raw/ for permitted temporary input. Register origin, capture status and verified Slack #raw or Drive links in SOURCES.md. Preserve reader exclusions.
 - Write unique generalized synthesis to knowledge/; write procedures to their cookbook/runbook owner.
 - Keep references in REFERENCES.md and unresolved understanding in GAPS.md.
 - Define research by living units; keep dated evidence in YYYY/MM-DD/ and log entries at most two lines.

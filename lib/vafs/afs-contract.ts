@@ -30,8 +30,8 @@ export const afsStandard = {
   name: "Agentic FileSystem",
   shortName: "AFS",
   sourcePath: "https://github.com/alvarovillalbaa/afs",
-  version: "2026-10-10",
-  lastUpdated: "2026-10-10",
+  version: "2026-12-29",
+  lastUpdated: "2026-12-29",
 } as const
 
 export const afsPathGroups: AfsPathGroup[] = [
@@ -39,7 +39,7 @@ export const afsPathGroups: AfsPathGroup[] = [
     id: "memory",
     title: "Memory",
     summary:
-      "Durable history, facts, lessons, fixes, steering traces, and reflections that help agents improve across sessions.",
+      "Durable history, facts, lessons, fixes, and decisions that help agents improve across sessions.",
     paths: [
       {
         path: "/logs/",
@@ -66,22 +66,10 @@ export const afsPathGroups: AfsPathGroup[] = [
           "Actual errors, solutions, and regression-prevention evidence under YYYY/MM-DD/.",
       },
       {
-        path: "/steers/",
-        label: "Steers",
-        description:
-          "Traces of agent work redirected by a human or secondary model, including what changed.",
-      },
-      {
         path: "/decisions/",
         label: "Decisions",
         description:
           "Brief living decisions and rationale; canonical goals remain in Notion.",
-      },
-      {
-        path: "/reflections/",
-        label: "Reflections",
-        description:
-          "Detailed reflections based on recurring project, workflow, platform, or agent behavior.",
       },
     ],
   },
@@ -128,6 +116,12 @@ export const afsPathGroups: AfsPathGroup[] = [
           "Structured object records such as clients, employees, vendors, accounts, or projects.",
       },
       {
+        path: "/raw/",
+        label: "Raw intake",
+        description:
+          "Transient permitted inputs. Record external Slack #raw or Drive origins in SOURCES.md and preserve access boundaries.",
+      },
+      {
         path: "/results/",
         label: "Results",
         description: "Preserved work outputs under YYYY/MM-DD/.",
@@ -164,7 +158,7 @@ export const afsPathGroups: AfsPathGroup[] = [
           "Operational procedures for known repeatable work.",
       },
       {
-        path: "/research/",
+        path: "/research/<unit>/",
         label: "Research",
         description:
           "Living units with ordered questions, hypotheses, reasoning, method, evidence, and status.",
@@ -307,7 +301,7 @@ export const agentsFsTemplateFiles: TemplateFile[] = [
     title: "Agent Rules",
     description: "Workspace operating rules and AFS management.",
     content: `# AGENTS.md
-Last updated: 2026-10-10
+Last updated: 2026-12-29
 
 This repository is an AFS-compatible agents-fs workspace.
 
@@ -315,13 +309,14 @@ This repository is an AFS-compatible agents-fs workspace.
 
 - Search maintained knowledge and its references before consulting source artifacts.
 - Preserve source identity, URLs, dates, status, and authors when available in SOURCES.md.
-- Keep raw inputs and copied artifacts in the correct private Google Drive; verify a recoverable copy before removing original bytes.
+- Use raw/ only for transient, permitted intake. Record Slack #raw or Drive originals in SOURCES.md. Verify recoverable copies before removing original bytes.
 - Keep unique generalized knowledge and perspectives in knowledge/; operations belong in cookbooks/ or runbooks/.
 - Define continuous research in \`research/<unit>/README.md\` with ordered questions, hypotheses, reasoning, method, evidence, and status.
-- Use YYYY/MM-DD/ for logs, lessons, fixes, audits, plans, and results; each log entry is at most two lines.
+- Use YYYY/MM-DD/ for logs, lessons/<domain>, fixes, audits, plans, and results. Log friction in at most two lines per change. Record regressions with their fixes.
 - Keep \`facts/<domain>/\`, decisions/, specs/, cookbooks/, knowledge/, runbooks/, and research/ living without date directories.
 - Folder docs: core README.md/ARCHITECTURE.md/TESTS.md; conditional SETUP.md/CHANGELOG.md/SECURITY.md; rare OVERVIEW.md/FAQ.md/DEPENDENCIES.md. Procedures and decisions use their topic folders, with no folder-level RUNBOOK.md or DECISIONS.md.
-- Goals belong in canonical Notion and link from ROADMAP.md; templates stay beside generated content.
+- Link canonical Notion goals from ROADMAP.md. Separate Personal Goals from Clous Goals and Metrics. Keep templates beside generated content.
+- Record problems in Notion or Linear tasks or dated audits. Cite the source near each non-obvious claim.
 - REFERENCES.md catalogs links and owner guides; GAPS.md records unresolved understanding.
 - Use branch and pull request writeback when authorized; never infer permission to merge or publish.
 `,
@@ -331,11 +326,11 @@ This repository is an AFS-compatible agents-fs workspace.
     title: "agents-fs",
     description: "Repository entrypoint for humans and agents.",
     content: `# agents-fs
-Last updated: 2026-10-10
+Last updated: 2026-12-29
 
 This repository stores portable AFS instructions, unique knowledge, work history, and provenance. Start with [AGENTS.md](AGENTS.md), then [REFERENCES.md](REFERENCES.md), [SOURCES.md](SOURCES.md), and [GAPS.md](GAPS.md).
 
-[Knowledge](knowledge/README.md) contains generalized synthesis. [Research](research/README.md) explains unit definitions. Raw artifacts belong in private Drive and goals in canonical Notion.
+[Knowledge](knowledge/README.md) contains generalized synthesis. [Research](research/README.md) explains unit definitions. Use raw/ for temporary intake and preserve links to external originals. Goals live in Notion.
 `,
   },
   {
@@ -360,7 +355,7 @@ Add labeled external references and technical owner-guide links here rather than
 
 No external artifacts have been captured by this template. For each source, record origin, original path or URL, date, author when known, capture/ingestion status, verified private Drive artifact, checksums when migrated, and compiled destinations. Preservation does not prove ingestion.
 
-The workspace owner must select and verify a private Google Drive destination appropriate to that workspace before preserving raw material or removing original bytes. No destination account has been configured by this scaffold. Keep unread or inaccessible URLs visible.
+Record temporary raw/ paths and external Slack #raw or Drive links with their original access boundaries. Verify the destination and recoverable bytes before removing originals. No destination account has been configured by this scaffold. Keep unread or inaccessible URLs visible.
 `,
   },
   {
@@ -369,7 +364,7 @@ The workspace owner must select and verify a private Google Drive destination ap
     description: "Unresolved understanding and resolution evidence.",
     content: `# Gaps
 
-The workspace owner must select the private Drive destination and canonical Notion goal records. This template has not verified those destinations, source artifacts, or ingestion. Record unresolved understanding with impact, owner when known, next action, and evidence needed to resolve it.
+The workspace owner must identify any external archive and the canonical Notion goal records. This template has not verified those destinations, source artifacts, or ingestion. Record unresolved understanding with impact, owner when known, next action, and evidence needed to resolve it.
 `,
   },
   {
@@ -377,7 +372,7 @@ The workspace owner must select the private Drive destination and canonical Noti
     title: "Knowledge",
     description: "Unique generalized knowledge and perspectives with provenance.",
     content: `# Knowledge
-Last updated: 2026-10-10
+Last updated: 2026-12-29
 
 Keep unique generalized knowledge, original perspectives, and source-backed synthesis here. Prefer updating an existing page over creating duplicates. Do not mirror online material or define operations; procedures belong in cookbooks/ or runbooks/. Preserve provenance through SOURCES.md and distinguish hypotheses from verified evidence.
 `,

@@ -8,7 +8,7 @@ Hosted development is active. The first milestone is read-only retrieval with ve
 
 Prototype connection statuses, source commit examples, cleanup PR URLs and sync success records are demonstration fixtures. Current external services, repository creation, source ingestion, hosted retrieval, permissions and deployments were not verified. The architecture/API/deployment pages retain historical contracts under the root README's scope.
 
-The template owner must choose and verify the correct private Drive destination and canonical Notion goals before intake or deletion. Templates contain no accepted research topics or invented experiments. Research units must be defined when their real intent and evidence are known.
+The template owner must identify the applicable external archives and canonical Notion goals. Verify destination access and recoverable bytes before removing originals. Templates contain no accepted research topics or invented experiments. Research units must be defined when their real intent and evidence are known.
 
 ## Verification limits
 
