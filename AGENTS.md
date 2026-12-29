@@ -8,7 +8,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 The virtual filesystem is an active, top-priority project. Maintain the AFS catalog, exported templates and local reader while developing the hosted layer. Keep local-only behavior independently usable. For hosted work, first verify tenant-scoped reads, denied access and provenance with synthetic fixtures. A roadmap decision does not activate integrations, grant credentials, or authorize deployment.
 
-AFS management lives in AGENTS.md. Root REFERENCES.md catalogs guides, SOURCES.md records provenance, and GAPS.md names unresolved owners. Application evidence lives in docs/ under YYYY/MM-DD/. Raw artifacts belong in the correct private Drive, goals in canonical Notion, and templates beside their generated content. Knowledge is unique generalized synthesis; research uses defined units. Use branch-and-PR review when authorized, with no inferred merge authority.
+AFS management lives in AGENTS.md. Root REFERENCES.md catalogs guides, SOURCES.md records provenance, and GAPS.md names unresolved owners. Application evidence lives in docs/ under YYYY/MM-DD/. Use raw/ for permitted transient intake, keep links to originals in Slack #raw or Drive, link Notion goals from ROADMAP.md and keep templates beside their content. Knowledge is unique generalized synthesis; research uses defined units. Use branch-and-PR review when authorized, with no inferred merge authority.
 
 The separately accepted local reader/MCP profile below retains its scoped acceptance and verification gates.
 

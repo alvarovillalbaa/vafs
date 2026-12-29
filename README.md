@@ -29,7 +29,7 @@ The December plan supersedes the earlier hosted design. [PR #3](https://github.c
 - CLI and MCP bridge in `bin/vafs.mjs` and `bin/vafs-mcp.mjs`.
 - Exportable skills in `packages/skills/vafs-use` and `packages/skills/vafs-devs`.
 
-The hosted prototype uses Supabase for metadata. The current AFS contract keeps maintained instructions, unique knowledge, and work history in `agents-fs`, raw artifacts in private Drive, goals in Notion, references in REFERENCES.md, and provenance in SOURCES.md. The prototype's legacy raw routes remain documented in [GAPS.md](GAPS.md).
+The hosted prototype uses Supabase for metadata. The current AFS contract keeps maintained instructions, unique knowledge, and work history in `agents-fs`, permitted temporary inputs in raw/, original Slack or Drive links in SOURCES.md, goals in Notion, references in REFERENCES.md, and provenance in SOURCES.md. The prototype's legacy raw routes remain documented in [GAPS.md](GAPS.md).
 
 ## Commands
 
