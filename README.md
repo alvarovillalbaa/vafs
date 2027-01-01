@@ -4,6 +4,28 @@
 > **Project family:** [Agent Infrastructure](https://github.com/alvarovillalbaa#agent-infrastructure) · **Area:** Local context reader
 <!-- project-family:end -->
 
+**Where did the agent get that answer?** Trace a sentence to a file, line range and revision in a sample workspace.
+
+[Interactive example](docs/launch/index.html) · [Watch 30 seconds](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Implementation notes](docs/local-retrieval.md) · [Contribute](CONTRIBUTING.md) · [License](LICENSE)
+
+[![vAFS offline example showing review a release](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+### Try the example
+
+Download [index.html](docs/launch/index.html) with **Download raw file** and open it locally. Select **Review a release**, then set **Evidence** to **Provenance**. The release rule travels with its source range. Save the example as JSON to inspect the inputs and result. The film shows this standalone example. No login, installation or API key is required.
+
+This read-only teaching example uses invented text. It reads no files and exercises neither MCP nor hosted access controls.
+
+### Get started
+
+Use the source checkout and Node.js with npm to install the locked dependencies. The [local reader guide](docs/local-retrieval.md) explains how to select an authorized test root for the CLI. The example runs without Node.
+
+```sh
+npm ci
+```
+
+## Project reference
+
 Last updated: 2026-12-21
 
 **Active · top priority.** vAFS is the Virtual Agentic FileSystem for [AFS](https://github.com/alvarovillalbaa/afs) workspaces. The project includes the local file reader, its read-only MCP entrypoint and a hosted layer under development. The hosted contracts are prototypes. The next milestone is an isolated, read-only retrieval path for one authorized workspace, with source revisions and access checks verified before adding writeback.
